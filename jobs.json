@@ -1,14 +1,22 @@
 {
-  "updated": "2026-11-30T13:00:15.549796Z",
-  "count": 36,
+  "updated": "2026-12-01T20:31:14.146908Z",
+  "count": 53,
   "jobs": [
     {
-      "title": "Quality Assurance Analyst I | TP Kenya at Teleperformance",
+      "title": "Business Intelligence (BI) Analyst at Teleperformance",
       "company": "",
       "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/quality-assurance-analyst-i-tp-kenya-teleperformance-1",
+      "url": "https://www.myjobmag.co.ke/job/business-intelligence-bi-analyst-teleperformance",
       "source": "MyJobMag",
-      "description": "Quality Assurance Analyst I | TP Kenya at Teleperformance"
+      "description": "Business Intelligence (BI) Analyst at Teleperformance"
+    },
+    {
+      "title": "E-Commerce Operations Analyst - Intern at a Reputable Company",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/e-commerce-operations-analyst-intern",
+      "source": "MyJobMag",
+      "description": "E-Commerce Operations Analyst - Intern at a Reputable Company This company is looking to recruit qualified applicants for E-Commerce Operations Analyst - Intern role 01 December Featured"
     },
     {
       "title": "Supply Chain officer Interns - 3 Posts",
@@ -17,6 +25,38 @@
       "url": "https://www.myjobmag.co.ke/job/supply-chain-officer-interns-3-posts-kenya-electricity-generating-company-kengen",
       "source": "MyJobMag",
       "description": "Supply Chain officer Interns - 3 Posts"
+    },
+    {
+      "title": "Senior Associate Primary Data Intelligence at Genesis Analytics",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/senior-associate-primary-data-intelligence-genesis-analytics-1",
+      "source": "MyJobMag",
+      "description": "Senior Associate Primary Data Intelligence at Genesis Analytics Our purpose is to unlock value in Africa. We use our analytical capabilities to improve decision-making and, through better decisions, to unlock substantial value for our clients and society. While we... 01 December"
+    },
+    {
+      "title": "Data Engineer at APA Life Assurance Company Ltd",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/data-engineer-apa-life-assurance-company-ltd-1",
+      "source": "MyJobMag",
+      "description": "Data Engineer at APA Life Assurance Company Ltd KEY PRIMARY RESPONSIBILITIES Developing and maintaining data pipelines and workflows to support the extraction, transformation and loading of data from multiple sources; Supporting the integra 01 December"
+    },
+    {
+      "title": "Senior Data Scientist at Diamond Trust Bank (DTB)",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/senior-data-scientist-diamond-trust-bank-dtb",
+      "source": "MyJobMag",
+      "description": "Senior Data Scientist at Diamond Trust Bank (DTB) About the Role: This role plays a key part in advancing the Bank's data-driven decision-making agenda by developing and deploying advanced analytics, machine learning, and predictive modelling 01 December"
+    },
+    {
+      "title": "Manager - Data Engineering at Diamond Trust Bank (DTB)",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/manager-data-engineering-diamond-trust-bank-dtb",
+      "source": "MyJobMag",
+      "description": "Manager - Data Engineering at Diamond Trust Bank (DTB) About the Role: This role is responsible for leading the development, operation, and continuous enhancement of the Bank's enterprise data platforms, data pipelines, and AI data services to e 01 December"
     },
     {
       "title": "Data Analyst at Mount Kenya University",
@@ -35,20 +75,44 @@
       "description": "Attachment/ Internship-Data Analytics at Kenya Revenue Authority (KRA) Requirements Should be a continuing 1st degree student (Undergraduate) in their 3rd, 4th or final year of study and Diploma students in their 2nd, 3rd or final year from a recognized University/ 25 November"
     },
     {
-      "title": "Assistant Manager, Data Engineer at I&M Bank",
+      "title": "HR Payroll Operations Officer at Victory Farms",
       "company": "",
       "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/assistant-manager-data-engineer-i-m-bank",
+      "url": "https://www.myjobmag.co.ke/job/hr-payroll-operations-officer-victory-farms",
       "source": "MyJobMag",
-      "description": "Assistant Manager, Data Engineer at I&M Bank Job Description The Assistant Manager, Data Engineer will design, develop, and maintain robust, scalable, and secure data pipelines and infrastructure that support data-driven decision-making ac 24 November"
+      "description": "HR Payroll Operations Officer at Victory Farms Key Responsibilities: Attendance and Leave Management Oversee attendance management across all Victory Farms sites, ensuring biometric systems are operational and employee punches are accurat 01 December"
     },
     {
-      "title": "Data Engineer at APA Life Assurance Company Ltd",
+      "title": "Assistant Operations Manager \u2013 Marine Works at Victory Farms",
       "company": "",
       "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/data-engineer-apa-life-assurance-company-ltd",
+      "url": "https://www.myjobmag.co.ke/job/assistant-operations-manager-marine-works-victory-farms",
       "source": "MyJobMag",
-      "description": "Data Engineer at APA Life Assurance Company Ltd KEY PRIMARY RESPONSIBILITIES Developing and maintaining data pipelines and workflows to support the extraction, transformation and loading of data from multiple sources; Supporting the integra 23 November"
+      "description": "Assistant Operations Manager \u2013 Marine Works at Victory Farms Key Responsibilities: Moorings Plan and supervise mooring installation, including anchors, chains, ropes, buoys, shackles and collectors. Run the monthly mooring inspection of every offshor 01 December"
+    },
+    {
+      "title": "Roving Operations Manager (Health) at Kenya Red Cross Society",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/roving-operations-manager-health-kenya-red-cross-society",
+      "source": "MyJobMag",
+      "description": "Roving Operations Manager (Health) at Kenya Red Cross Society Purpose The purpose of the Roving Operations Manager (Health) is to strengthen operational management in Public Health through in country (specifically Kenya) and remote support to escalation of 01 December"
+    },
+    {
+      "title": "National Lottery Operations Officer II - 4 Posts at National Lottery Board",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/national-lottery-operations-officer-ii-4-posts-national-lottery-board",
+      "source": "MyJobMag",
+      "description": "National Lottery Operations Officer II - 4 Posts at National Lottery Board NLB/NLOOII/2/2026 Job Descriptions An officer at this level may be deployed in any of the following functional areas: Operations and Licensing Assisting in receiving, recording, and pro 01 December"
+    },
+    {
+      "title": "Senior National Lottery Operations Officer - 2 Posts at National Lottery Board",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/senior-national-lottery-operations-officer-2-posts-national-lottery-board",
+      "source": "MyJobMag",
+      "description": "Senior National Lottery Operations Officer - 2 Posts at National Lottery Board NLB/SNLO/2/2026 Job Descriptions An officer at this level may be deployed in any of the following functional areas: Operations and Licensing Duties and responsibilities at this level 01 December"
     },
     {
       "title": "Operations Manager at Medprime Training College",
@@ -75,36 +139,20 @@
       "description": "Operations Officer at Kimisitu Investment Company Limited - KICL Job Purpose The Operations Officer is responsible for coordinating, implementing, and monitoring the company's day-to-day operational activities to ensure efficient service delivery, effecti 27 November"
     },
     {
-      "title": "Field Operations Manager at Mavuno Organics",
+      "title": "Research Associate III \u2013 LIMS & Digital Labs at International Livestock Research Institute (ILRI)",
       "company": "",
       "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/field-operations-manager-mavuno-organics",
+      "url": "https://www.myjobmag.co.ke/job/research-associate-iii-lims-and-digital-labs-international-livestock-research-institute-ilri",
       "source": "MyJobMag",
-      "description": "Field Operations Manager at Mavuno Organics KEY RESPONSIBILITIES Lead and develop our field operations team, including agronomists and supervisors. Expand and manage our network of contracted farmers and commercial growers. Ens 26 November"
+      "description": "Research Associate III \u2013 LIMS & Digital Labs at International Livestock Research Institute (ILRI) About the position: The position supports the configuration and administration of LIMS and related laboratory digital solutions, including laboratory workflows, instrument interfaces, routine sys 01 December"
     },
     {
-      "title": "Operations Manager at Satime East Africa Limited(SACCO Times)",
+      "title": "Research Associate III- Economist at International Livestock Research Institute (ILRI)",
       "company": "",
       "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/operations-manager-satime-east-africa-limited-sacco-times",
+      "url": "https://www.myjobmag.co.ke/job/research-associate-iii-economist-international-livestock-research-institute-ilri",
       "source": "MyJobMag",
-      "description": "Operations Manager at Satime East Africa Limited(SACCO Times) Are you a strategic thinker, an exceptional organiser and a results-driven leader who can turn business objectives into operational excellence? SATIMES EAST AFRICA LIMITED, publishers of SACCO Ti 25 November"
-    },
-    {
-      "title": "BSc Project Planning and Management/Operations Management/Health Systems Management/Monitoring and Evaluation Internship - Nairobi at Kenya Medical Research - KEMRI",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/bsc-project-planning-and-management-operations-management-health-systems-management-monitoring-and-evaluation-internship-nairobi-kemya-medical-research-kemri",
-      "source": "MyJobMag",
-      "description": "BSc Project Planning and Management/Operations Management/Health Systems Management/Monitoring and Evaluation Internship - Nairobi at Kenya Medical Research - KEMRI Vacancy Requirements: Bachelor\u2019s Degree in Project Planning and Management/Operations Management/Health Systems management/Monitoring and Evaluation Have graduated and in possession of t 25 November"
-    },
-    {
-      "title": "EXP SSA KE | Gateway Operations Manager at DHL",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/exp-ssa-ke-gateway-operations-manager-dhl-1",
-      "source": "MyJobMag",
-      "description": "EXP SSA KE | Gateway Operations Manager at DHL Overall Role Purpose The Gateway Operations Manager is a key leadership role responsible for managing, coordinating, and optimizing all gateway operations to ensure efficiency, security, and com 25 November"
+      "description": "Research Associate III- Economist at International Livestock Research Institute (ILRI) About the position: The position will further provide research assistance in activities related to the Accelerating Financial Resilience & Insurance for Young African Women in Agrifood Systems (AF 01 December"
     },
     {
       "title": "Research Officer I at County Assembly Of Machakos",
@@ -131,28 +179,92 @@
       "description": "Research Associate - Kenya at Laterite THE ENVIRONMENT YOU\u2019RE STEPPING INTO You will join our Kenya team in a high-trust environment. We are low on bureaucracy but high on individual accountability. You won\u2019t be micromana 26 November"
     },
     {
-      "title": "Supply Chain Manager at World Vision Kenya",
+      "title": "Crop Protection Manager \u2013 Hippo Farm at AAA Growers",
       "company": "",
       "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/supply-chain-manager-world-vision-kenya-2",
+      "url": "https://www.myjobmag.co.ke/job/crop-protection-manager-hippo-farm-aaa-growers",
       "source": "MyJobMag",
-      "description": "Supply Chain Manager at World Vision Kenya World Vision is an international Christian relief, development and advocacy organisation working in almost 100 countries world-wide to create lasting change in the lives of children, families and comm... 30 November"
+      "description": "Crop Protection Manager \u2013 Hippo Farm at AAA Growers AAA Growers is one of the leading exporters of premium & prepared vegetables from Kenya and the largest commercial grower and exporter of chillies from Kenya. We aim to provide quality products wh... 01 December"
     },
     {
-      "title": "Trainer - Crop Farming",
+      "title": "Research Associate III \u2013 LIMS & Digital Labs",
       "company": "",
       "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/trainer-crop-farming-laikipia-skills-and-talent-training-institute-lstti",
+      "url": "https://www.myjobmag.co.ke/job/research-associate-iii-lims-and-digital-labs-international-livestock-research-institute-ilri",
       "source": "MyJobMag",
-      "description": "Trainer - Crop FarmingTrainer - Poultry KeepingTrainer - Dairy FarmingTrainer - Pig FarmingTrainer - Apiculture (Beekeeping)Trainer - Agribusiness"
+      "description": "Research Associate III \u2013 LIMS & Digital Labs"
     },
     {
-      "title": "Supply Chain Management Officer I",
+      "title": "Research Associate III- Economist",
       "company": "",
       "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/supply-chain-management-officer-i-the-kaiboi-national-polytechnic",
+      "url": "https://www.myjobmag.co.ke/job/research-associate-iii-economist-international-livestock-research-institute-ilri",
       "source": "MyJobMag",
-      "description": "Supply Chain Management Officer I"
+      "description": "Research Associate III- Economist"
+    },
+    {
+      "title": "Data Engineer",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/data-engineer-apa-life-assurance-company-ltd-1",
+      "source": "MyJobMag",
+      "description": "Data Engineer"
+    },
+    {
+      "title": "Senior Data Scientist",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/senior-data-scientist-diamond-trust-bank-dtb",
+      "source": "MyJobMag",
+      "description": "Senior Data ScientistData Science & AI EngineerManager - Data Engineering"
+    },
+    {
+      "title": "Manager - Data Engineering",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/manager-data-engineering-diamond-trust-bank-dtb",
+      "source": "MyJobMag",
+      "description": "Manager - Data Engineering"
+    },
+    {
+      "title": "Advanced Analytics Engineer at Plan International",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/advanced-analytics-engineer-plan-international",
+      "source": "MyJobMag",
+      "description": "Advanced Analytics Engineer at Plan International Plan International was founded over 75 years ago with a mission to promote and protect the rights of children. The organisation was set up by British journalist John Langdon-Davies and refugee work... 01 December"
+    },
+    {
+      "title": "Assistant Lake Logistics Manager",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/assistant-lake-logistics-manager-victory-farms",
+      "source": "MyJobMag",
+      "description": "Assistant Lake Logistics Manager"
+    },
+    {
+      "title": "HR Payroll Operations Officer",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/hr-payroll-operations-officer-victory-farms",
+      "source": "MyJobMag",
+      "description": "HR Payroll Operations Officer"
+    },
+    {
+      "title": "Assistant Operations Manager \u2013 Marine Works",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/assistant-operations-manager-marine-works-victory-farms",
+      "source": "MyJobMag",
+      "description": "Assistant Operations Manager \u2013 Marine Works"
+    },
+    {
+      "title": "Crop Farming",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/crop-farming-laikipia-skills-and-talent-training-institute-lstti",
+      "source": "MyJobMag",
+      "description": "Crop FarmingPoultry KeepingDairy FarmingPig FarmingApiculture (Beekeeping)Agribusiness"
     },
     {
       "title": "Seed Sales Coordinator",
@@ -168,6 +280,30 @@
       "location": "Kenya",
       "url": "https://www.brightermonday.co.ke/listings/operations-manager-rrv255",
       "source": "BrighterMonday",
+      "description": ""
+    },
+    {
+      "title": "Senior Analytics Engineer (2 Positions) at Jacaranda Health",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://jobwebkenya.com/jobs/senior-analytics-engineer-2-positions-jacaranda-health/",
+      "source": "JobWebKenya",
+      "description": ""
+    },
+    {
+      "title": "Analytics Engineer at Jacaranda Health",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://jobwebkenya.com/jobs/analytics-engineer-jacaranda-health/",
+      "source": "JobWebKenya",
+      "description": ""
+    },
+    {
+      "title": "Supply Chain Manager at Africa Healthcare Network",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://jobwebkenya.com/jobs/supply-chain-manager-africa-healthcare-network/",
+      "source": "JobWebKenya",
       "description": ""
     },
     {
