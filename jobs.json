@@ -1,14 +1,30 @@
 {
-  "updated": "2026-12-11T19:04:07.880006Z",
-  "count": 50,
+  "updated": "2026-12-12T17:46:34.888292Z",
+  "count": 46,
   "jobs": [
     {
-      "title": "Procurement & Supply Chain Officer at Jemtrac Limited",
+      "title": "Monitoring and Evaluation",
       "company": "",
       "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/procurement-and-supply-chain-officer-jemtrac-limited",
+      "url": "https://www.myjobmag.co.ke/job/monitoring-and-evaluation-swahilipot-hub-foundation",
       "source": "MyJobMag",
-      "description": "Procurement & Supply Chain Officer at Jemtrac Limited"
+      "description": "Monitoring and Evaluation"
+    },
+    {
+      "title": "Data Engineer / API, Dashboard and Interoperability Specialist",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/data-engineer-api-dashboard-and-interoperability-specialist-corus-international-2",
+      "source": "MyJobMag",
+      "description": "Data Engineer / API, Dashboard and Interoperability Specialist"
+    },
+    {
+      "title": "LRS - Agronomist",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/lrs-agronomist-international-maize-and-wheat-improvement-center-cimmyt",
+      "source": "MyJobMag",
+      "description": "LRS - Agronomist"
     },
     {
       "title": "Product Manager - Agriculture & Climate Technologies at Safaricom Kenya",
@@ -17,70 +33,6 @@
       "url": "https://www.myjobmag.co.ke/job/product-manager-agriculture-and-climate-technologies-safaricom-kenya",
       "source": "MyJobMag",
       "description": "Product Manager - Agriculture & Climate Technologies at Safaricom Kenya Responsibilities Health and Safety Uphold the company code of conduct, policies and procedures, ensuring integrity and accountability in every aspect of your work. All employees have a resp 08 December"
-    },
-    {
-      "title": "Data Scientist Intern at Britam",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/data-scientist-intern-britam-1",
-      "source": "MyJobMag",
-      "description": "Data Scientist Intern at Britam Job Purpose: The intern will support the Data team in transforming enterprise data into actionable insights, gaining structured, hands-on experience in data preparation, analysis, modellin 10 December"
-    },
-    {
-      "title": "Sustainability Data Analyst at Bata",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/sustainability-data-analyst-bata",
-      "source": "MyJobMag",
-      "description": "Sustainability Data Analyst at Bata REQUIREMENTS: Three years' experience in data analysis, business intelligence or reporting. Advanced Excel and Power BI (Power Query, DAX). A degree in a quantitative discipline (e.g. Da 08 December"
-    },
-    {
-      "title": "Data Analyst at Lake Dental Clinic",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/data-analyst-lake-dental-clinic",
-      "source": "MyJobMag",
-      "description": "Data Analyst at Lake Dental Clinic What you will do Build reports and dashboards on appointments, billing and patient trends. Make sense of our numbers to improve care for our administrative team and patients. Spot patterns t 07 December"
-    },
-    {
-      "title": "Data Engineering Lead Analyst- Cigna Healthcare at Cigna",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/data-engineering-lead-analyst-cigna-healthcare-cigna",
-      "source": "MyJobMag",
-      "description": "Data Engineering Lead Analyst- Cigna Healthcare at Cigna The Position The International Health Data Engineering team sits at the heart of the International Health Delivery Services organization and is responsible for Cigna's Data Integration Hub, 07 December"
-    },
-    {
-      "title": "Data Analyst Grade 11: Office of the Registrar (Academic) at Kenyatta University",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/data-analyst-grade-11-office-of-the-registrar-academic-kenyatta-university",
-      "source": "MyJobMag",
-      "description": "Data Analyst Grade 11: Office of the Registrar (Academic) at Kenyatta University Main Duties and Responsibilities Prepare, validate and submit accurate regulatory data returns using specified templates. Design interactive dashboards and analytical models to monitor enrolme 04 December"
-    },
-    {
-      "title": "Evaluation Specialists, Methodologists and Data Analysts at SoCha",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/evaluation-specialists-methodologists-and-data-analysts-socha",
-      "source": "MyJobMag",
-      "description": "Evaluation Specialists, Methodologists and Data Analysts at SoCha Background The WHO Evaluation Office is setting up long-term agreements with selected firms to carry out independent evaluations for WHO headquarters, regional offices and country offices. SoCha 03 December"
-    },
-    {
-      "title": "Head of Data and Business Intelligence at Naivas",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/head-of-data-and-business-intelligence-naivas",
-      "source": "MyJobMag",
-      "description": "Head of Data and Business Intelligence at Naivas Role Description The Head of Data and Business Intelligence is a full-time, on-site role based in Nairobi County, Kenya. This role leads the design and implementation of the organization\u2019 02 December"
-    },
-    {
-      "title": "Consultant - Research and Data Analyst at Indepth Research Services (IRES)",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/consultant-research-and-data-analyst-indepthresearch",
-      "source": "MyJobMag",
-      "description": "Consultant - Research and Data Analyst at Indepth Research Services (IRES) Kenya Indepth Research Institute (IRES) is seeking a Research and Data Analyst to support research, evaluation and programme monitoring. Key Responsibilities Design and implement research an 02 December"
     },
     {
       "title": "Service Operations Manager at Safaricom Kenya",
@@ -171,6 +123,14 @@
       "description": "Industrial Attachment - Research at Kenya Seed Company Ltd Kenya Seed Company, as an equal opportunity employer, recognises the importance of Industrial Attachments for students in institutions of higher learning who are required to complete a period of time 03 December"
     },
     {
+      "title": "Consultant - Research and Data Analyst at Indepth Research Services (IRES)",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/consultant-research-and-data-analyst-indepthresearch",
+      "source": "MyJobMag",
+      "description": "Consultant - Research and Data Analyst at Indepth Research Services (IRES) Kenya Indepth Research Institute (IRES) is seeking a Research and Data Analyst to support research, evaluation and programme monitoring. Key Responsibilities Design and implement research an 02 December"
+    },
+    {
       "title": "Research Associate III \u2013 LIMS & Digital Labs at International Livestock Research Institute (ILRI)",
       "company": "",
       "location": "Kenya",
@@ -243,22 +203,6 @@
       "description": "Graduate Ecde Teacher II (Senior Quality Assurance And Standards) - 8 Posts"
     },
     {
-      "title": "Supply Chain & Import/Export Officer",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/supply-chain-and-import-export-officer-peoplelink-consultants-ltd",
-      "source": "MyJobMag",
-      "description": "Supply Chain & Import/Export Officer"
-    },
-    {
-      "title": "Service Operations Manager",
-      "company": "",
-      "location": "Kenya",
-      "url": "https://www.myjobmag.co.ke/job/service-operations-manager-solvo-global",
-      "source": "MyJobMag",
-      "description": "Service Operations Manager"
-    },
-    {
       "title": "LOGISTICS MANAGER",
       "company": "",
       "location": "Kenya",
@@ -275,10 +219,34 @@
       "description": ""
     },
     {
-      "title": "Service Operations Manager at Solvo Global",
+      "title": "Service Operations Manager at Safaricom Kenya",
       "company": "",
       "location": "Kenya",
-      "url": "https://jobwebkenya.com/jobs/service-operations-manager-solvo-global/",
+      "url": "https://jobwebkenya.com/jobs/service-operations-manager-safaricom-kenya/",
+      "source": "JobWebKenya",
+      "description": ""
+    },
+    {
+      "title": "Retail Credit Quality Assurance Manager at I&M Bank",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://jobwebkenya.com/jobs/retail-credit-quality-assurance-manager-im-bank/",
+      "source": "JobWebKenya",
+      "description": ""
+    },
+    {
+      "title": "Global Supply Chain Coordinator, CRRD Goods at International Rescue Committee",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://jobwebkenya.com/jobs/global-supply-chain-coordinator-crrd-goods-international-rescue-committee/",
+      "source": "JobWebKenya",
+      "description": ""
+    },
+    {
+      "title": "Business Intelligence Analyst at Moringa School",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://jobwebkenya.com/jobs/business-intelligence-analyst-moringa-school/",
       "source": "JobWebKenya",
       "description": ""
     },
