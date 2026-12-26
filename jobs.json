@@ -1,7 +1,15 @@
 {
-  "updated": "2026-12-25T09:56:36.835111Z",
-  "count": 31,
+  "updated": "2026-12-26T09:28:51.880792Z",
+  "count": 33,
   "jobs": [
+    {
+      "title": "Field Operations Officer at a Reputable Company",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://www.myjobmag.co.ke/job/field-operations-officer-1",
+      "source": "MyJobMag",
+      "description": "Field Operations Officer at a Reputable Company"
+    },
     {
       "title": "Operations Officer",
       "company": "",
@@ -128,6 +136,14 @@
       "location": "Kenya",
       "url": "https://www.brightermonday.co.ke/listings/logistics-manager-2kqk8e",
       "source": "BrighterMonday",
+      "description": ""
+    },
+    {
+      "title": "Senior Research Scientist I at International Vaccine Institute (IVI)",
+      "company": "",
+      "location": "Kenya",
+      "url": "https://jobwebkenya.com/jobs/senior-research-scientist-international-vaccine-institute-ivi-2/",
+      "source": "JobWebKenya",
       "description": ""
     },
     {
